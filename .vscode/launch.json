@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-DataJpaHrProjetcApplication<data-jpa-hr-projetc>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.global.hr.data_jpa_hr_projetc.DataJpaHrProjetcApplication",
+            "projectName": "data-jpa-hr-projetc",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
